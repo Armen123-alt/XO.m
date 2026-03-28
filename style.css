@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+}
+body{background: #000000;
+}
+.box {
+ 
+ 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.arm1 {
+  border: 3px solid rgb(255, 255, 255);
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-size: 30px;
+  font-weight: 800;
+  color: red;
+  font-family: 'Courier New', Courier, monospace;
+}
+.a {
+  display: flex;
+  justify-content: center;
+}
