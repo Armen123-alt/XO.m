@@ -145,10 +145,10 @@ setTimeout(ddd,0)
    document.getElementById("v2").innerHTML == "X" && 
   document.getElementById("v5").innerHTML == "X" && 
     document.getElementById("v8").innerHTML == "X"){
-      alert("win X")
-    
-    
-       location.reload()
+     setTimeout(() => {
+    alert("X win");
+    location.reload();
+}, 300);
      
     }
   else if(document.getElementById("v1").innerHTML == "O" && document.getElementById("v2").innerHTML == "O" && 
@@ -170,11 +170,28 @@ setTimeout(ddd,0)
    document.getElementById("v2").innerHTML == "O" && 
   document.getElementById("v5").innerHTML == "O"&& 
     document.getElementById("v8").innerHTML == "O"){
-      alert("0 win")
-      location.reload()
+     setTimeout(() => {
+    alert("O win");
+    location.reload();
+}, 300);
       
     }
- 
+  else {
+    if (
+        document.getElementById("v1").innerHTML !== "" &&
+        document.getElementById("v2").innerHTML !== "" &&
+        document.getElementById("v3").innerHTML !== "" &&
+        document.getElementById("v4").innerHTML !== "" &&
+        document.getElementById("v5").innerHTML !== "" &&
+        document.getElementById("v6").innerHTML !== "" &&
+        document.getElementById("v7").innerHTML !== "" &&
+        document.getElementById("v8").innerHTML !== "" &&
+        document.getElementById("v9").innerHTML !== ""
+    ) {
+       setTimeout(() => {
+    alert("draw");
+    location.reload();
+}, 300);
+    }
+}
   }
-
-  
